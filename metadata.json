@@ -1,0 +1,6 @@
+{
+  "name": "Chacha Prompt Vault",
+  "description": "チャチャ（旧アニロール）用のキャラクター・ロールプレイ・画像プロンプトを整理・保存・AI生成・ワンタップコピーできる専用管理アプリ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
